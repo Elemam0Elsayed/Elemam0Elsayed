@@ -15,7 +15,7 @@ I test web, mobile, and ERP systems — currently testing an ERP system at **GiR
 
 | Project | What it is |
 |---|---|
-| [Amazon Test Automation](https://github.com/Elemam0Elsayed/Amazon-Test-Automation-Selenium-Java-TestNG-) | Selenium + Java + TestNG framework for Amazon Egypt — 46 test cases: registration, login, and cart |
+| [Amazon Test Automation](https://github.com/Elemam0Elsayed/Amazon-Test-Automation-Selenium-Java-TestNG) | Selenium + Java + TestNG framework for Amazon Egypt — 46 test cases: registration, login, and cart |
 | [ERP Playwright TS](https://github.com/Elemam0Elsayed/ERP-Playwright-TS) | Playwright + TypeScript automation framework for an ERP web application (in progress) |
 | HR API Testing | REST Assured API tests for a mock HR system — 76 test cases, 10 bugs *(repo coming soon)* |
 
