@@ -17,7 +17,7 @@ Explore my [Portfolio](https://elemam0elsayed.github.io) and connect with me on 
 - 🌱 Currently expanding my automation skills with **Playwright and TypeScript**.
 - 🎓 **ITI Software Testing Graduate** | **ISTQB® Certified Tester Foundation Level v4.0**.
 - 🐛 Passionate about designing effective test cases, writing reproducible bug reports, and building reliable regression suites.
-- 📍 Based in **Mansoura, Egypt**.
+- 📍 Based in **Cairo, Egypt**.
 
 </td>
 <td width="42%" valign="top">
@@ -59,7 +59,7 @@ E-commerce automation framework built with Selenium WebDriver, Java, and TestNG.
 - Allure and Extent Reports.
 - GitHub Actions CI/CD integration.
 
-**2. HR Management API Testing**
+**2. [HR Management API Testing](https://github.com/Elemam0Elsayed/HR-API-Test-Automation-RestAssured-Java-TestNG)**
 
 API automation project using REST Assured and TestNG to validate a mock HR management system.
 
@@ -69,7 +69,6 @@ API automation project using REST Assured and TestNG to validate a mock HR manag
 - API response and execution-time validation.
 - 10 documented bugs.
 
-*Repository coming soon.*
 
 **3. GeniePT Mobile Application**
 
@@ -104,7 +103,7 @@ An ongoing UI automation project for an ERP web application using Playwright and
 - 💼 [LinkedIn](https://www.linkedin.com/in/elemam-elsayed)
 - 🌐 [Portfolio](https://elemam0elsayed.github.io)
 - 💻 [GitHub](https://github.com/Elemam0Elsayed)
-- 📍 Mansoura, Egypt
+- 📍 Cairo, Egypt
 
 ---
 
